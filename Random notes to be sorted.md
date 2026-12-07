@@ -135,3 +135,5 @@ Roxanne (mtg) meteorites fall boss fight where she keeps trying to get ways to d
 Colorist that makes things gain properties based on color E.G red makes things go faster (from warhammer 40k)
 
 Seventeen again reference
+
+Claptrap from pre-sequel as a temporary ally with all the fun 
