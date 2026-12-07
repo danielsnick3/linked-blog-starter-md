@@ -1,16 +1,16 @@
-| Traits                                                                                                                                                                                                                                                                                     |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Hopeless - (Tier 3 Ruthless) This enemy will seek to set up situations to kill player characters, even as to go to great detriment to itself to kill a PC, and the deciding roll of their fate is not allowed to be modified in any way besides the base roll. (No Lucky/Inspiration/Etc.) |
-|                                                                                                                                                                                                                                                                                            |
-| Improved Combo - The abilities can be purposefully combo’d, the enemy can set up their ability to combo with other abilities, not tied to randomness.                                                                                                                                      |
-|                                                                                                                                                                                                                                                                                            |
-| Tactician - Player characters may not go back upon their actions once they have passed their turn.                                                                                                                                                                                         |
-|                                                                                                                                                                                                                                                                                            |
-| Deadly - This enemy can inflict a large amount of front loaded damage, breaking the normal HP threshold set in place to prevent one shots, etc.                                                                                                                                            |
-|                                                                                                                                                                                                                                                                                            |
-| Accursed - This enemy is a servant of a Cursed Spirit that is actively participating in the fight.                                                                                                                                                                                         |
-|                                                                                                                                                                                                                                                                                            |
-|                                                                                                                                                                                                                                                                                            |
+| Traits                                                                                                                                                |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ruthless - This enemy will target downed players and will attempt to finish them when given the chance. (i.e. "dead-dead")                            |
+|                                                                                                                                                       |
+| Improved Combo - The abilities can be purposefully combo’d, the enemy can set up their ability to combo with other abilities, not tied to randomness. |
+|                                                                                                                                                       |
+| Tactician - Player characters may not go back upon their actions once they have passed their turn.                                                    |
+|                                                                                                                                                       |
+| Martial Adept: This enemy is a Martial Weapon Specialist and can engage/be engaged in martial clashes.                                                |
+|                                                                                                                                                       |
+|                                                                                                                                                       |
+|                                                                                                                                                       |
+|                                                                                                                                                       |
 
 Abilities
 
