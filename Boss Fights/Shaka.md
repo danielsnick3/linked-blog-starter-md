@@ -8,7 +8,7 @@
 |                                                                                                                                                       |
 | Martial Adept: This enemy is a Martial Weapon Specialist and can engage/be engaged in martial clashes.                                                |
 |                                                                                                                                                       |
-|                                                                                                                                                       |
+| Delayed Snypases: This creature must prepare their actions for 1 turn                                                                                 |
 |                                                                                                                                                       |
 |                                                                                                                                                       |
 
@@ -16,7 +16,12 @@ Abilities
 
 Neutral
 
+
+Technical
+
 Flamethrower:
+
+Piercing
 
 Stabby Stab Stab: As an action this creature performs a 3-step assault.
 1. This creature performs a thrust dealing 1d8 piercing damage. On a hit losing 5 blood.
