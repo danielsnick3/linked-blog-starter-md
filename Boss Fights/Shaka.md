@@ -19,6 +19,8 @@ Neutral
 
 Technical
 
+Lateral Laser: This creature moves 15ft in a line shooting a pulsating laser laterally (sideways) as it moves. This laser deals 4d12 force damage to all creatures or half as much on a successful dc 18 dexterity saving throw.
+
 Flamethrower:
 
 Piercing
